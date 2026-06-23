@@ -1,0 +1,294 @@
+/* External CSS style file */
+
+* {
+   box-sizing: border-box;
+}
+
+body {
+   font-family: Arial;
+   padding: 10px;
+   background: #f1f1f1;
+}
+
+/* Header (div) formatting */
+.header {
+   padding: 10px;
+   text-align: center;
+   background-color: #cccccc;
+   color: #000000;
+}
+
+.header h1 {
+   font-size: 50px;
+}
+
+
+/* Make the logo have a rounded edge */
+img.top-image {
+   vertical-align: middle;
+}
+
+/* CSS Layout from W3Schools: https://www.w3schools.com/css/css_templates.asp */
+/* Style the top navigation bar */
+.topnav {
+   overflow: hidden;
+   background-color: #e5e5e5;
+ }
+ 
+ /* Style the topnav links */
+ .topnav a {
+   float: left;
+   display: block;
+   color: black;
+   text-align: center;
+   padding: 14px 16px;
+   text-decoration: none;
+ }
+ 
+ /* Change color on hover */
+ .topnav a:hover {
+   background-color: #ddd;
+   color: black;
+ }
+ 
+ /* Style the content */
+ .content {
+   background-color: #ddd;
+   padding: 10px;
+ }
+ 
+ /* Style the footer */
+ .footer {
+   background-color: #cccccc;
+   padding: 10px;
+ }
+
+ .hero {
+    background-color: #666;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+}
+
+.card-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.fact-card {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+    min-height: 250px;
+    text-align: center;
+}
+
+.why-section {
+    background-color: #cccccc;
+    margin-top: 30px;
+    padding: 30px;
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.fact-card {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.filter-panel {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.button {
+    background: #2c3e50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f7fa;
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 24px;
+    background-color: #3498db;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.button:hover {
+    background-color: #2980b9;
+}
+
+/* Cards */
+.card-container {
+    display: flex;
+    gap: 20px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.fact-card {
+    flex: 1;
+    min-width: 220px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: 0.2s;
+}
+
+.fact-card:hover {
+    transform: translateY(-3px);
+}
+
+.fact-card h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.fact-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #3498db;
+}
+
+/* Filter panel */
+.filter-panel {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.filter-panel select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+/* Sections */
+.why-section {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Navigation */
+.topnav {
+    background-color: #1f2937;
+}
+
+.topnav a {
+    color: white;
+    transition: 0.2s;
+}
+
+.topnav a:hover {
+    background-color: #374151;
+    color: white;
+}
+
+/* Header */
+.header {
+    background: white;
+    padding: 40px;
+    text-align: center;
+}
+
+/* Footer */
+.footer {
+    background-color: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    background-color: #3498db;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+.applied-filters {
+    background: white;
+    padding: 15px 20px;
+    border-left: 5px solid #3498db;
+    border-radius: 8px;
+    margin: 20px 0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.applied-filters p {
+    margin: 8px 0 0 0;
+    color: #2c3e50;
+}
